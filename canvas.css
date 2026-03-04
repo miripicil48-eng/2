@@ -1,0 +1,19 @@
+body{
+background-color: rgb(5, 31, 61);
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+margin: 0;
+}
+
+#juego{
+
+border: 3px solid rgb(57, 255, 84);
+
+}
+
+canvas {
+  display: block;
+  margin: auto;
+}
